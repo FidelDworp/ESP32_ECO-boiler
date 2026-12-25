@@ -15,6 +15,8 @@ Huidige versie: **v2.1 (23 nov 2026) — wifi-herstel na stroompanne, versie zic
 
 De boiler krijgt ook warmte van 2 JIDE-haarden (eigen pompen, niet via deze controller).
 
+**Elektrische weerstand (2 kW):** schakelt met zijn eigen thermostaat, niet via deze controller. Hij hangt achter een automaat C20 met kWh-teller in de onderverdeelkast van de verdieping. De SSR's die ervoor voorzien waren, zijn nooit op 230 V aangesloten en worden weggenomen (stand 25/12/2026).
+
 ## 2. Hardware
 
 | Onderdeel | Aansluiting ESP32-C6 |
